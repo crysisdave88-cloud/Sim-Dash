@@ -1,0 +1,23 @@
+{
+  "ScreenCount": 1.0,
+  "InGameScreensIndexs": [
+    0
+  ],
+  "IdleScreensIndexs": [
+    0
+  ],
+  "MainPreviewIndex": 0,
+  "IsOverlay": false,
+  "OverlaySizeWarning": true,
+  "MetadataVersion": 2.0,
+  "EnableOnDashboardMessaging": true,
+  "PitScreensIndexs": [],
+  "SimHubVersion": "9.11.17",
+  "Category": null,
+  "Title": "Edge Full Dash",
+  "Description": "2536 x 696 full dash for the Xeneon Edge XL slot: speedometer, tacho, three-gauge pod, gear, lap times, fuel",
+  "Author": null,
+  "Width": 2536.0,
+  "Height": 696.0,
+  "DashboardVersion": ""
+}

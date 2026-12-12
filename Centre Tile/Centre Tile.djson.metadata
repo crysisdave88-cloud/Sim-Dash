@@ -1,0 +1,23 @@
+{
+  "ScreenCount": 1.0,
+  "InGameScreensIndexs": [
+    0
+  ],
+  "IdleScreensIndexs": [
+    0
+  ],
+  "MainPreviewIndex": 0,
+  "IsOverlay": false,
+  "OverlaySizeWarning": true,
+  "MetadataVersion": 2.0,
+  "EnableOnDashboardMessaging": true,
+  "PitScreensIndexs": [],
+  "SimHubVersion": "9.11.17",
+  "Category": null,
+  "Title": "Centre Tile",
+  "Description": "840 x 696 centre tile for the Xeneon Edge: tacho, gear, speed, fuel, water temperature, shift lights",
+  "Author": null,
+  "Width": 840.0,
+  "Height": 696.0,
+  "DashboardVersion": ""
+}

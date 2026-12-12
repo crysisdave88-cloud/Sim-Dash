@@ -1,0 +1,17 @@
+# Reference material from other authors. Not ours to publish.
+HSV GTS/
+HSV GTS.zip
+HSV dash raw text.txt
+Corsair samples/
+Corsair samples outline.txt
+
+# Private dashes. Not part of the free public set.
+Rally Focus */
+Rally Focus *.simhubdash
+
+# Leftovers from building packages
+*.zip
+
+# Windows clutter
+Thumbs.db
+desktop.ini

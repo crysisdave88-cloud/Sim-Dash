@@ -1,0 +1,23 @@
+{
+  "ScreenCount": 1.0,
+  "InGameScreensIndexs": [
+    0
+  ],
+  "IdleScreensIndexs": [
+    0
+  ],
+  "MainPreviewIndex": 0,
+  "IsOverlay": false,
+  "OverlaySizeWarning": true,
+  "MetadataVersion": 2.0,
+  "EnableOnDashboardMessaging": true,
+  "PitScreensIndexs": [],
+  "SimHubVersion": "9.11.17",
+  "Category": null,
+  "Title": "Turbo Tile v2",
+  "Description": "840 x 344 small tile for the Xeneon Edge: turbo boost dial, boost figure and bar",
+  "Author": null,
+  "Width": 840.0,
+  "Height": 344.0,
+  "DashboardVersion": ""
+}

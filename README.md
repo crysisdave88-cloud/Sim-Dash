@@ -149,7 +149,8 @@ confirmed or corrected them.
 ## Roadmap
 
 - Vehicle-specific dash sets, available separately
-- Custom dashes on request
+- Custom dashes on request. To ask for one, open an issue on this
+  repository's Issues tab.
 
 ## Credits
 

@@ -144,13 +144,12 @@ confirmed or corrected them.
 - Standard system font throughout. No segment-style display font yet.
 - Some labels on the Centre Tile are small.
 - Lights are square. Backgrounds are flat colours with no textures.
-- Running many widgets at once adds load. [Your own note on performance, if any]
+- Running many widgets at once adds load.
 
 ## Roadmap
 
 - Vehicle-specific dash sets, available separately
-- [Preview thumbnails for each dash]
-- [Anything else you plan]
+- Custom dashes on request
 
 ## Credits
 

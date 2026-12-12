@@ -4,7 +4,7 @@ Pixel-exact SimHub dashboards for the Corsair Xeneon Edge touchscreen (2560 x 72
 Full-width dashes plus mix-and-match tiles built at iCUE's exact widget slot sizes,
 so they fill the screen with no black bars.
 
-[Screenshot or photo of the full set running on the Edge]
+![Edge Full Dash running live on the Xeneon Edge](screenshots/edge-full-dash.png)
 
 ## Why this exists
 
